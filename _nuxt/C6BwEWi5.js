@@ -1,0 +1,1 @@
+import{useLayout as t}from"./u4Q3bS7f.js";import{c as e}from"./C0vMNtnJ.js";const n={__name:"AppFooter",setup(r){const{layoutConfig:o}=t();return e(()=>`/dashboard/layout/images/${o.darkTheme.value?"logo-white":"logo-dark"}.svg`),(a,u)=>null}};export{n as default};
